@@ -15,10 +15,13 @@ namespace ProjectShift
         }
     }
 
+    [DefaultExecutionOrder(-100)]
     [RequireComponent(typeof(BoxCollider), typeof(MeshRenderer))]
     public sealed class BattlefieldGrid : MonoBehaviour
     {
-        [SerializeField, Min(1f)] private float tileSize = 3.2f;
+        [SerializeField, Min(1f)] private float tileSize = 5f;
+        public float TileSize => tileSize;
+        public Vector3 StartCenter => tiles[3, 2].Center;
         [SerializeField] private Vector2Int[] blockedTiles = new Vector2Int[0];
 
         private BattleTile[,] tiles;
@@ -27,9 +30,14 @@ namespace ProjectShift
 
         private void Awake()
         {
+            const int width = 6, depth = 5;
+            transform.localScale = new Vector3(width * tileSize, transform.localScale.y, depth * tileSize);
+            Physics.SyncTransforms();
+            Camera camera = Camera.main;
+            if (camera != null && camera.orthographic)
+                camera.orthographicSize = Mathf.Max(3.4f, 4.3f / camera.aspect) * tileSize;
+
             Bounds bounds = GetComponent<BoxCollider>().bounds;
-            int width = Mathf.FloorToInt(bounds.size.x / tileSize);
-            int depth = Mathf.FloorToInt(bounds.size.z / tileSize);
             tiles = new BattleTile[width, depth];
 
             // 완전한 정사각형만 중앙에 배치하고 남는 가장자리는 이동 대상에서 제외한다.
@@ -45,7 +53,6 @@ namespace ProjectShift
             foreach (Vector2Int cell in blockedTiles)
                 if (Contains(cell.x, cell.y)) tiles[cell.x, cell.y].Walkable = false;
 
-            if (width == 0 || depth == 0) return;
             for (int x = 0; x <= width; x++)
             {
                 Vector3 start = origin + Vector3.right * (x * tileSize);
