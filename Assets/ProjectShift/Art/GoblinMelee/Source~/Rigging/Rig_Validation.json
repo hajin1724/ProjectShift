@@ -1,0 +1,192 @@
+{
+  "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot"
+  ],
+  "actions_created": 0,
+  "unweighted": 0,
+  "max_influences": 4,
+  "poses": {
+    "Rest": {
+      "min_body_z": 0.000436953007010743,
+      "max_edge_stretch_ratio": 1.0000110244326523,
+      "weapon_hand_matrix_error": 0.0
+    },
+    "ArmsForward": {
+      "min_body_z": 0.000436953007010743,
+      "max_edge_stretch_ratio": 8.545565966791845,
+      "weapon_hand_matrix_error": 5.960464477539063e-08
+    },
+    "WeaponRaised": {
+      "min_body_z": 0.000436953007010743,
+      "max_edge_stretch_ratio": 11.967313303564403,
+      "weapon_hand_matrix_error": 1.7881393432617188e-07
+    },
+    "ForwardSlash": {
+      "min_body_z": 0.000436953007010743,
+      "max_edge_stretch_ratio": 8.218879834161529,
+      "weapon_hand_matrix_error": 1.1920928955078125e-07
+    },
+    "KneesBent": {
+      "min_body_z": 0.03492289036512375,
+      "max_edge_stretch_ratio": 3.165690078285003,
+      "weapon_hand_matrix_error": 0.0
+    },
+    "Stride": {
+      "min_body_z": 0.013777436688542366,
+      "max_edge_stretch_ratio": 4.01588832636992,
+      "weapon_hand_matrix_error": 0.0
+    }
+  },
+  "test_angles": {
+    "Rest": {},
+    "ArmsForward": {
+      "RightUpperArm": [
+        -65,
+        0,
+        0
+      ],
+      "LeftUpperArm": [
+        -65,
+        0,
+        0
+      ],
+      "RightLowerArm": [
+        -25,
+        0,
+        0
+      ],
+      "LeftLowerArm": [
+        -25,
+        0,
+        0
+      ]
+    },
+    "WeaponRaised": {
+      "RightUpperArm": [
+        -125,
+        -25,
+        0
+      ],
+      "RightLowerArm": [
+        -35,
+        0,
+        0
+      ],
+      "Chest": [
+        0,
+        0,
+        -8
+      ]
+    },
+    "ForwardSlash": {
+      "RightUpperArm": [
+        -60,
+        0,
+        -18
+      ],
+      "RightLowerArm": [
+        -12,
+        0,
+        0
+      ],
+      "Chest": [
+        0,
+        0,
+        14
+      ],
+      "Spine": [
+        4,
+        0,
+        0
+      ]
+    },
+    "KneesBent": {
+      "RightUpperLeg": [
+        -25,
+        0,
+        0
+      ],
+      "LeftUpperLeg": [
+        -25,
+        0,
+        0
+      ],
+      "RightLowerLeg": [
+        45,
+        0,
+        0
+      ],
+      "LeftLowerLeg": [
+        45,
+        0,
+        0
+      ],
+      "RightFoot": [
+        -20,
+        0,
+        0
+      ],
+      "LeftFoot": [
+        -20,
+        0,
+        0
+      ]
+    },
+    "Stride": {
+      "RightUpperLeg": [
+        -25,
+        0,
+        0
+      ],
+      "LeftUpperLeg": [
+        20,
+        0,
+        0
+      ],
+      "RightLowerLeg": [
+        10,
+        0,
+        0
+      ],
+      "LeftLowerLeg": [
+        25,
+        0,
+        0
+      ],
+      "RightFoot": [
+        15,
+        0,
+        0
+      ],
+      "LeftFoot": [
+        -35,
+        0,
+        0
+      ]
+    }
+  },
+  "rest_deformation_error": 7.598131170262075e-08,
+  "triangles_total": 8000,
+  "limitations": [
+    "Large arm poses still stretch some arm/body contact triangles. Further localized topology/weight cleanup recommended before final animation.",
+    "Leg poses tested without ground IK: soles can lift from the floor.",
+    "Humanoid and Unity Play Mode not tested."
+  ]
+}

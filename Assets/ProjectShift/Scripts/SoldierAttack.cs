@@ -7,6 +7,7 @@ namespace ProjectShift
         private SoldierHealth health;
         private Squad squad;
         private float nextCheck;
+        public event System.Action AttackPerformed;
 
         public void Initialize(SoldierHealth owner, Squad unit)
         {
@@ -32,7 +33,8 @@ namespace ProjectShift
             // 같은 프레임 안에서 유효한 표적을 고른 직후 한 번만 타격한다.
             nextCheck = Time.time + (target == null ? 0.15f : squad.AttackInterval);
             if (target == null) return;
-            target.TakeDamage(squad.AttackDamage);
+            target.TakeDamage(squad.AttackDamage, this);
+            AttackPerformed?.Invoke(); // 외형에만 알린다. 애니메이션은 피해를 적용하지 않는다.
             Debug.DrawLine(transform.position, target.transform.position, Color.cyan, 0.2f);
         }
     }

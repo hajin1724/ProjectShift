@@ -1,0 +1,42 @@
+{
+  "GoblinMelee_Idle": {
+    "frames": [
+      1,
+      60
+    ],
+    "endpoint_matrix_error": 8.549648648661326e-18,
+    "min_mesh_z": 0.000436953007010743,
+    "root_translation": 0,
+    "weapon_relative_error": 2.384185791015625e-07
+  },
+  "GoblinMelee_Walk": {
+    "frames": [
+      1,
+      30
+    ],
+    "endpoint_matrix_error": 8.549648648661326e-18,
+    "min_mesh_z": 0.0004999824450351298,
+    "root_translation": 0,
+    "weapon_relative_error": 2.384185791015625e-07
+  },
+  "GoblinMelee_Attack": {
+    "frames": [
+      1,
+      36
+    ],
+    "endpoint_matrix_error": 0.0,
+    "min_mesh_z": 0.000436953007010743,
+    "root_translation": 0,
+    "weapon_relative_error": 2.384185791015625e-07
+  },
+  "attack_event": {
+    "frame": 19,
+    "seconds_from_frame_1": 0.6,
+    "normalized_time": 0.5142857142857142
+  },
+  "limitations": [
+    "Existing rig stretches at large arm angles; animation uses limited arm range.",
+    "Unity Play Mode and Humanoid mapping not tested.",
+    "In-place gait must be matched to game movement speed to avoid sliding."
+  ]
+}

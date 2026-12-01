@@ -36,13 +36,11 @@ namespace ProjectShift
             next.x = Mathf.Clamp(next.x, bounds.min.x, bounds.max.x);
             next.z = Mathf.Clamp(next.z, bounds.min.z, bounds.max.z);
             Vector3 direction = next - position;
-            if (direction.sqrMagnitude > 0.00000001f &&
-                Physics.SphereCast(position, radius, direction.normalized, out RaycastHit hit,
-                    direction.magnitude, walls, QueryTriggerInteraction.Ignore))
+            if (!SoldierClearance.Clear(position, next, radius, walls))
             {
-                next = position + direction.normalized * Mathf.Max(0f, hit.distance - 0.002f);
+                next = position;
                 velocity = Vector3.zero;
-                direction = next - position;
+                direction = Vector3.zero;
             }
             Quaternion facing = velocity.sqrMagnitude > 0.0025f && direction.sqrMagnitude > 1e-10f
                 ? Quaternion.LookRotation(direction) : settledFacing;

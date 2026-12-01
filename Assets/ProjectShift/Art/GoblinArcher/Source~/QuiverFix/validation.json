@@ -1,0 +1,18 @@
+{
+  "frames": 32,
+  "before_chest_relative_drift_m": 0.26556487248553323,
+  "after_chest_relative_drift_m": 7.562981570034933e-07,
+  "edge_length_change_m": 5.582972773254813e-07,
+  "body_vertex_change_m": 0.0,
+  "action_unchanged": true,
+  "skeleton_unchanged": true,
+  "quiver_vertices": 750,
+  "body_vertices": 2423,
+  "bone": "Spine",
+  "weight": 1.0,
+  "fbx_reimport_rigid_error_m": 1.0280721372759544e-06,
+  "fbx_frame_range": [
+    2,
+    33
+  ]
+}

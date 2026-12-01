@@ -1,0 +1,6 @@
+Low Poly Modular Castle Asset for Free by ouz209, via Sketchfab, CC BY 4.0
+
+Source: https://sketchfab.com/3d-models/low-poly-modular-castle-asset-for-free-5bb5c67b55614f7181e8239a28086f72
+License: https://creativecommons.org/licenses/by/4.0/
+Changes: Selected wall, gate and tower modules; normalized transforms, resized, rotated and arranged for Project SHIFT. Removed separate geometry blocking the gate passage.
+Original Sketchfab archive: Sketchfab_ouz209_ModularCastle_Original.zip

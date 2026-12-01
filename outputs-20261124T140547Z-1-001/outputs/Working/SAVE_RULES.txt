@@ -1,0 +1,8 @@
+Project SHIFT 작업 파일
+
+GrasslandCastle.blend에 변경 사항을 같은 경로로 저장한다.
+일반 작업에서는 새 버전 파일이나 .blend1을 생성하지 않는다. 자동 저장 스크립트에서는 해당 Blender 프로세스의 save_version을 0으로 설정한다.
+큰 변경이나 위험한 작업에 필요한 경우에만 Archive에 백업한다.
+Original은 보존한다. Unity 결과물은 Export/GrasslandCastle.glb로 관리한다.
+Sketchfab 원본과 라이선스는 Original/Sketchfab에 보존한다.
+별도 요청이 없으면 전체 씬 분석과 반복 MCP 호출을 피한다.
